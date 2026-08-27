@@ -1,0 +1,18 @@
+:root { --fg: #1c2733; --accent: #0b6e99; --bg: #fbfbf9; }
+body { font: 16px/1.6 system-ui, sans-serif; color: var(--fg); background: var(--bg);
+       max-width: 46rem; margin: 0 auto; padding: 1rem 1.25rem; }
+header { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+         border-bottom: 1px solid #ddd; padding-bottom: .5rem; margin-bottom: 1rem; }
+.logo { font-weight: 700; text-decoration: none; color: var(--accent); }
+nav { display: flex; gap: .75rem; flex-wrap: wrap; }
+nav a { color: var(--fg); text-decoration: none; }
+a { color: var(--accent); }
+pre { background: #eef2f5; padding: .75rem; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; margin: 1rem 0; }
+th, td { border-bottom: 1px solid #e2e6ea; padding: .35rem .5rem; text-align: left; }
+th { color: #445; font-weight: 600; }
+.pager { margin: 1rem 0; display: flex; gap: .5rem; align-items: center; }
+.pager .disabled { color: #aab; }
+figure { margin: 1rem 0; }
+footer { border-top: 1px solid #ddd; margin-top: 2rem; padding-top: .5rem;
+         color: #667; font-size: .85rem; }

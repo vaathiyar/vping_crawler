@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: false
+  # Lets Puppeteer download its bundled Chrome on install, so a fresh clone works
+  # with nothing but `pnpm install`. Set CHROME_PATH in .env to point at an
+  # existing Chromium and skip using the bundled one at runtime.
+  puppeteer: true

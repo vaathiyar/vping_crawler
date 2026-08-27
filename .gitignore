@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+job_posting.txt
+task.txt
+CLAUDE.md

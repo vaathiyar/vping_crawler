@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sample Snapshot — Visualping Challenge</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<script src="/static/js/main.js" defer></script>
+<script src="/static/js/widgets.js" defer></script>
+</head>
+<body>
+<header>
+  <a href="/" class="logo">Visualping Challenge</a>
+  <nav><a href="/docs/">Docs</a> <a href="/blog">Blog</a> <a href="/products/?v=6">Products</a> <a href="/help/">Help</a> <a href="/notes/">Notes</a> <a href="/wiki/index.html">Wiki</a></nav>
+  <nav class="extra" data-extra-nav aria-label="quick links"></nav>
+</header>
+<main>
+  <h1>Sample Snapshot</h1>
+  <p>Audit baseline viewport classify cluster vector threshold audit webhook notify audit ticket. Migration guide digest zone label proxy region classify mirror pixel packet cluster detect metric visual report. Diff interval capture anchor snapshot latency header mirror webhook stream anomaly cache backoff threshold session. Zone storage baseline retry history sync index handshake. Shard shard metric history proxy diff timeout object parse detect shard notify baseline field channel.</p>
+  <p>Header payload object compare socket embed ledger gateway queue snapshot column. Field domain storage selector rule policy timeout field threshold alert label gateway. Upstream payload visual interval anchor origin webhook anomaly signal channel index.</p>
+  <p>Compare worker signal label fragment vector viewport archive batch cluster snapshot. Channel buffer shard schedule pixel packet render search resolver selector internal runbook detect. Label compare schedule policy record digest rule ledger visual region design memo replica storage record handshake latency ledger. Batch sample ticket notify cache timeout cookie field replica vector history timeout compare. Proxy zone storage audit gateway sample worker payload change.</p>
+  <p>Object retry handshake region notify stream bucket domain selector embed classify timeout history ticket postmortem draft vector column. Visual report vector diff baseline timeout upstream storage bucket page policy label render monitor bucket search. Retry report schedule cookie resolver index worker search. History snapshot element fragment selector API reference capture cache filter stream timeout webhook archive storage. Detect gateway ledger monitor replica cluster domain buffer field.</p>
+  <figure><img src="/static/img/diagram-1.png" alt="illustration" width="160"><figcaption>Compare label shard element label buffer cluster vector schema detect pipeline digest extract mirror.</figcaption></figure>
+  <section class="related"><h2>Related</h2>
+<ul>
+    <li><a href="/notes/bucket-pixel-alert/index.html">Bucket Pixel Alert</a></li>
+    <li><a href="/help/visual-metric-packet/">Visual Metric Packet</a></li>
+    <li><a href="/help/classify-retry/">Classify Retry</a></li>
+</ul></section>
+</main>
+<footer>
+  <p>Internal knowledge base &middot; generated content &middot; not indexed.</p>
+</footer>
+</body>
+</html>

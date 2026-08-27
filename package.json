@@ -1,0 +1,27 @@
+{
+  "name": "visualping-crawler",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Two-channel crawler for the Visualping take-home: recovers VISUALPING{...} passwords with full provenance.",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "crawl": "tsx src/main.ts crawl",
+    "render": "tsx src/main.ts render",
+    "full": "tsx src/main.ts full",
+    "extract": "tsx src/main.ts extract",
+    "extract:pptr": "tsx src/main.ts extract pptr",
+    "extract:fetch": "tsx src/main.ts extract fetch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "puppeteer": "^24.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^2.1.0"
+  }
+}

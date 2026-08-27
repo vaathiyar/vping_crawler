@@ -5,6 +5,16 @@ where each one was found.
 
 It crawls the same site **two different ways** and merges the results.
 
+
+#### Note: The repo was written entirely in an AI-Assisted session. 
+The repo contains code written at a script-poc level. (i.e. prioritzed task completion and velocity over code-quality).
+
+The code quality and structure can be improved a lot and is no where near production quality (but readable, though).
+
+While I have reviewed the code commited by AI at a LLD/function level, there are portions whose code hasn't been reviewed line-by-line.
+
+Having said that, the final scripts should function properly.
+
 ## Why two crawlers
 
 Because each one is blind to things the other can see.
